@@ -1,0 +1,21 @@
+.loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  color: var(--color-primary-600);
+}
+
+.loader-sm .loader-spinner { font-size: 20px; }
+.loader-md .loader-spinner { font-size: 32px; }
+.loader-lg .loader-spinner { font-size: 48px; }
+
+.loader-spinner {
+  animation: spin 1s linear infinite;
+}
+
+.loader-text {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}

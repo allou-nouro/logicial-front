@@ -1,0 +1,33 @@
+.reports-content {
+  min-height: 400px;
+}
+
+.report-section {
+  animation: fadeIn var(--transition-slow);
+}
+
+.report-summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-4);
+}
+
+.report-summary-card {
+  padding: var(--space-5);
+}
+
+.report-summary-label {
+  display: block;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--space-2);
+}
+
+.report-summary-value {
+  display: block;
+  font-size: var(--text-xl);
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}

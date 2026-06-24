@@ -1,0 +1,23 @@
+.th-content {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.sort-icon {
+  font-size: 12px;
+  transition: color var(--transition-fast);
+}
+
+.sort-icon.inactive {
+  color: var(--text-tertiary);
+  opacity: 0.4;
+}
+
+.sort-icon.active {
+  color: var(--color-primary-600);
+}
+
+.sortable:hover .sort-icon.inactive {
+  opacity: 0.8;
+}

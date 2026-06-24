@@ -1,0 +1,85 @@
+/* === Tablet & Below === */
+@media (max-width: 1024px) {
+  [dir="rtl"] .app-main,
+  [dir="ltr"] .app-main {
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+  }
+
+  .sidebar {
+    transform: translateX(100%);
+  }
+
+  [dir="ltr"] .sidebar {
+    transform: translateX(-100%);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .app-content {
+    padding: var(--space-4);
+    padding-top: calc(var(--header-height) + var(--space-4));
+  }
+}
+
+/* === Mobile === */
+@media (max-width: 768px) {
+  :root {
+    --layout-padding: var(--space-4);
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+  }
+
+  .page-actions {
+    width: 100%;
+  }
+
+  .page-actions > * {
+    flex: 1;
+  }
+
+  .pos-layout {
+    grid-template-columns: 1fr !important;
+  }
+
+  .data-table-wrapper {
+    overflow-x: auto;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+/* === Small Mobile === */
+@media (max-width: 480px) {
+  .card-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .modal-content {
+    margin: var(--space-4);
+    padding: var(--space-4);
+  }
+}

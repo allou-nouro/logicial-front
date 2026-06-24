@@ -1,0 +1,155 @@
+:root {
+  /* === Primary Colors - Fresh Green === */
+  --color-primary-50: #f0fdf4;
+  --color-primary-100: #dcfce7;
+  --color-primary-200: #bbf7d0;
+  --color-primary-300: #86efac;
+  --color-primary-400: #4ade80;
+  --color-primary-500: #22c55e;
+  --color-primary-600: #16a34a;
+  --color-primary-700: #15803d;
+  --color-primary-800: #166534;
+  --color-primary-900: #14532d;
+
+  /* === Neutral/Gray Colors === */
+  --color-gray-50: #f9fafb;
+  --color-gray-100: #f3f4f6;
+  --color-gray-200: #e5e7eb;
+  --color-gray-300: #d1d5db;
+  --color-gray-400: #9ca3af;
+  --color-gray-500: #6b7280;
+  --color-gray-600: #4b5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1f2937;
+  --color-gray-900: #111827;
+
+  /* === Semantic Colors === */
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: #3b82f6;
+
+  /* === Status Colors === */
+  --color-active: #22c55e;
+  --color-inactive: #ef4444;
+  --color-pending: #f59e0b;
+
+  /* === Background Colors === */
+  --bg-primary: #fafaf6;
+  --bg-secondary: #f5f4f0;
+  --bg-tertiary: #eeede8;
+  --bg-sidebar: #ffffff;
+  --bg-card: #ffffff;
+  --bg-modal-overlay: rgba(0, 0, 0, 0.5);
+  --bg-hover: #f3f4f6;
+  --bg-selected: #f0fdf4;
+
+  /* === Text Colors === */
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-tertiary: #9ca3af;
+  --text-inverse: #ffffff;
+  --text-link: #16a34a;
+
+  /* === Border Colors === */
+  --border-color: #e5e7eb;
+  --border-light: #f3f4f6;
+  --border-focus: #22c55e;
+
+  /* === Shadow === */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.07);
+  --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 40px rgba(0, 0, 0, 0.12);
+
+  /* === Border Radius === */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* === Spacing === */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* === Font Sizes === */
+  --text-xs: 11px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-lg: 16px;
+  --text-xl: 18px;
+  --text-2xl: 22px;
+  --text-3xl: 28px;
+  --text-4xl: 36px;
+
+  /* === Font Weights === */
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* === Line Heights === */
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+
+  /* === Transitions === */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.2s ease;
+  --transition-slow: 0.3s ease;
+
+  /* === Z-Index === */
+  --z-dropdown: 100;
+  --z-sidebar: 200;
+  --z-header: 150;
+  --z-modal: 300;
+  --z-toast: 400;
+
+  /* === Sidebar === */
+  --sidebar-width: 250px;
+  --sidebar-collapsed-width: 68px;
+
+  /* === Header === */
+  --header-height: 60px;
+
+  /* === Layout === */
+  --content-max-width: 1400px;
+  --layout-padding: var(--space-6);
+}
+
+html.dark {
+  --bg-primary: #1a2320;
+  --bg-secondary: #141a18;
+  --bg-tertiary: #1f2a26;
+  --bg-sidebar: #1a2320;
+  --bg-card: #1f2a26;
+  --bg-modal-overlay: rgba(0, 0, 0, 0.7);
+  --bg-hover: #0f3460;
+  --bg-selected: #0d2137;
+
+  --text-primary: #e4e6eb;
+  --text-secondary: #b0b3b8;
+  --text-tertiary: #6c757d;
+  --text-inverse: #1a1a2e;
+  --text-link: #4ade80;
+
+  --border-color: #2d3748;
+  --border-light: #1e293b;
+  --border-focus: #22c55e;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 20px 40px rgba(0, 0, 0, 0.6);
+}

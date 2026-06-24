@@ -1,0 +1,82 @@
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-full {
+  width: 100%;
+}
+
+.input-field {
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  height: 40px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  transition: all var(--transition-fast);
+  outline: none;
+}
+
+[dir="rtl"] .input-field {
+  padding-right: 12px;
+}
+
+[dir="ltr"] .input-field {
+  padding-left: 12px;
+}
+
+.input-field:focus {
+  border-color: var(--color-primary-500);
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.15);
+}
+
+.input-field::placeholder {
+  color: var(--text-tertiary);
+}
+
+.input-icon {
+  position: absolute;
+  color: var(--text-tertiary);
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+[dir="rtl"] .input-icon {
+  right: 12px;
+}
+
+[dir="ltr"] .input-icon {
+  left: 12px;
+}
+
+[dir="rtl"] .input-icon ~ .input-field {
+  padding-right: 36px;
+}
+
+[dir="ltr"] .input-icon ~ .input-field {
+  padding-left: 36px;
+}
+
+.input-error .input-field {
+  border-color: var(--color-error);
+}
+
+.input-error .input-field:focus {
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15);
+}
+
+.input-error .input-icon {
+  color: var(--color-error);
+}
+
+.input-field:disabled {
+  background: var(--bg-tertiary);
+  color: var(--text-tertiary);
+  cursor: not-allowed;
+}
